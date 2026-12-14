@@ -1,0 +1,13 @@
+# This repo is public and everything in it is published to the web.
+# A static site should hold no secrets at all; these lines are only a safety net.
+.env
+.env.*
+*.local
+*.pem
+*.key
+
+# OS and editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
