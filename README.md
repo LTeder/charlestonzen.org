@@ -9,9 +9,10 @@ There is deliberately **no build step, no framework, no JavaScript and no third-
 | File | What it is |
 |---|---|
 | `index.html` | The whole home page: all the text lives here |
-| `style.css` | All the styling |
+| `style.css` | All the styling. The site follows each visitor's light/dark setting: the colors are variables at the top, with the dark palette right below them. |
 | `404.html` | The "page not found" page |
 | `logo.svg`, `favicon.ico` | The logo and the browser-tab icon |
+| `map.webp`, `map-dark.webp` | The location map, light and dark versions. They're drawn from OpenStreetMap data, not loaded from a map service, so keep the OSM credit under the map. A script to redraw them is kept outside this repo. |
 | `fonts/` | Raleway and Gentium Book Plus, self-hosted (SIL Open Font License: see the `*-OFL.txt` files) |
 | `CNAME` | Tells GitHub Pages the site's domain. **Don't delete it.** |
 | `.nojekyll` | Tells GitHub Pages to publish the files as they are |
